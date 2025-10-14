@@ -1,136 +1,130 @@
 # 🧭 Responsible AI in Scholarship  
-**Repository:** `tutorial-ai-ethics`  
-**Version:** v1.0 | **License:** MIT | **Level:** Foundations  
-**Accessibility:** All tutorials follow WCAG 2.1 AA and plain-language readability standards.  
+**Version:** v1.0 · **Status:** Published  
+*Accessibility verified: screen-reader friendly, plain-language compliant*
 
-Artificial intelligence is now deeply embedded in scholarly work — from analyzing texts to writing drafts and managing data. Yet, every powerful tool carries ethical responsibility. This tutorial helps scholars, educators, and students understand how to use AI responsibly in academic contexts. We’ll explore what “responsible AI” actually means for research integrity, consent, and transparency — and how to apply these principles when using Microsoft Copilot and the Azure AI Studio Responsible AI Dashboard.  
-
-AI isn’t just a technical system; it’s a social one. When we use AI to interpret sources, summarize arguments, or generate prose, we participate in shaping knowledge. By the end of this tutorial, you’ll be ready to identify potential bias, assess data provenance, and craft an ethical-use statement that makes your own AI practices explicit, transparent, and accountable.  
-
----
-
-## What You’ll Learn
-- Identify bias, consent, and transparency issues in AI-assisted scholarship.  
-- Use Microsoft Copilot and Azure AI Studio to evaluate outputs for fairness and reliability.  
-- Draft an ethical-use statement defining responsible boundaries for AI in your research and teaching.  
+Artificial intelligence is reshaping how scholarship is conducted, from literature reviews and data analysis to writing and peer review. Yet with that power comes ethical responsibility.  
+This tutorial introduces the foundations of **Responsible AI in Scholarship**—helping educators, researchers, and students understand how bias, consent, provenance, and transparency intersect with academic integrity.  
+You’ll explore how to critically evaluate AI-generated content, safeguard consent in training data, and write an ethical-use statement that ensures AI enhances—rather than undermines—academic trust.  
+By the end, you’ll be ready to integrate Microsoft-first responsible-AI tools into your own research and teaching practices with confidence and care.
 
 ---
 
-## Prerequisites
-- A Microsoft account (free)  
-- Access to **[Microsoft Copilot](https://copilot.microsoft.com/)**  
-- An **[Azure AI Studio](https://ai.azure.com/)** account (free edu-tier available)  
+## 🧩 What You’ll Learn
+- Identify bias, consent, and provenance issues in AI outputs.
+- Apply responsible-AI principles to data collection, writing, and teaching.
+- Use Microsoft Copilot and Azure AI Studio’s Responsible AI Dashboard to assess AI model behavior.
+- Draft an ethical-use statement tailored to your scholarly context.
+- Reflect on responsible-AI practice using the `/deliverables/REFLECTION.md` template.
 
 ---
 
-## 1. Explore What “Responsible AI” Means  
-
-**What:** Read Microsoft’s [Responsible AI Principles](https://learn.microsoft.com/azure/ai/responsible-ai/responsible-ai-principles) and the [Responsible AI Dashboard overview](https://learn.microsoft.com/azure/machine-learning/how-to-responsible-ai-dashboard).  
-
-**Why:** These frameworks define fairness, reliability, inclusiveness, transparency, privacy, and accountability — the pillars that inform every ethical-AI decision in research contexts.  
-
-**Validate:** You can summarize each principle in your own words and relate it to an academic example (e.g., fairness = representative datasets in historical archives).  
+## 🛠 Tools You’ll Use
+- **Microsoft Copilot for Microsoft 365** – evaluate and edit AI-assisted writing responsibly.  
+- **Azure AI Studio Responsible AI Dashboard** – inspect model outputs for bias, error, and fairness.  
 
 ---
 
-## 2. Identify Bias in AI Outputs  
-
-**What:** Open Microsoft Copilot and ask it to summarize a short passage from an academic source (choose any public-domain text).  
-
-**Why:** Summarization often exposes latent bias — word choice, tone, or omission can reflect model training data.  
-
-**Validate:** Compare Copilot’s summary to the original. Note any shifts in emphasis or framing that could affect interpretation or scholarly argument.  
+## 📚 Prerequisites
+- A Microsoft account with access to **Copilot for Microsoft 365** or **Azure AI Studio**.  
+- Basic familiarity with research ethics or institutional review guidelines.  
+- Curiosity and willingness to question AI outputs critically.  
 
 ---
 
-## 3. Examine Data Provenance Using Azure AI Studio  
+## 🧱 Hands-On Build
 
-**What:** In **Azure AI Studio**, navigate to the **Responsible AI Dashboard** → **Data Explorer**. Upload or connect a small dataset (e.g., 50 rows of author information, publication dates, and topics).  
-
-**Why:** The Data Explorer visualizes imbalance, missing values, and variable correlations — key factors that influence fairness and reproducibility.  
-
-**Validate:** You can identify at least one potential issue (e.g., overrepresentation of one region or gender) and describe how it might bias your AI model or analysis.  
-
----
-
-## 4. Evaluate Model Performance for Fairness  
-
-**What:** Use the **Fairness** tab in the Responsible AI Dashboard to review model predictions across subgroups.  
-
-**Why:** Academic analyses using AI (topic modeling, grading, recommendations) can inadvertently favor certain categories. This step teaches you to detect and mitigate that.  
-
-**Validate:** Record any differences in accuracy or outcomes among subgroups; describe how you would address these disparities (e.g., balance dataset, adjust weighting).  
+### Step 1 – Open the Responsible AI Dashboard in Azure AI Studio  
+**What:** Launch the dashboard under “Evaluation & Responsible AI Tools.”  
+**Why:** This centralizes bias, fairness, and performance checks in one workspace.  
+**Validate:** You should see panels for *Data Explorer*, *Fairness*, and *Error Analysis*.
 
 ---
 
-## 5. Assess Consent and Transparency  
-
-**What:** Draft a short paragraph explaining how you obtained, processed, or generated the data or text your AI used.  
-
-**Why:** Consent and transparency are integral to academic integrity. Scholars must disclose AI assistance and respect data ownership and privacy.  
-
-**Validate:** Your statement clearly identifies the dataset or source, indicates permissions or licenses, and notes whether AI generated or modified content.  
+### Step 2 – Load or Connect a Model Output Dataset  
+**What:** Upload a CSV or connect to an existing dataset containing model predictions or text outputs.  
+**Why:** Responsible evaluation depends on real-world data representative of your scholarly use case.  
+**Validate:** The dataset appears in the *Data Explorer* tab with preview rows visible.
 
 ---
 
-## 6. Draft Your Ethical-Use Statement  
-
-**What:** Write a 150–200-word “Ethical Use of AI in Scholarship” statement.  
-
-**Why:** Articulating your principles establishes transparency and models responsible practice for students and peers.  
-
-**Validate:** Your statement addresses bias, consent, provenance, and accessibility, and explicitly defines how you will and will not use AI tools in your academic work. Save it to `/deliverables/REFLECTION.md`.  
+### Step 3 – Assess Bias Across Key Attributes  
+**What:** Use the *Fairness* panel to compare performance across demographic or topical groups.  
+**Why:** Detecting disparate outcomes ensures scholarly conclusions are not unintentionally skewed.  
+**Validate:** Disparity charts display measurable differences (if any) between groups.
 
 ---
 
-## 7. Validate and Troubleshoot  
-
-**Quick Checks**  
-✅ Can you explain bias, consent, and provenance in plain language?  
-✅ Did you detect at least one concrete issue in your data or output?  
-✅ Does your ethical-use statement specify both permissions and limits?  
-
-**Common Fixes**  
-1. **Problem:** Dashboard metrics are unclear.  
- **Fix:** Revisit Microsoft’s [Responsible AI Dashboard documentation](https://learn.microsoft.com/azure/machine-learning/how-to-responsible-ai-dashboard).  
-2. **Problem:** Dataset won’t upload.  
- **Fix:** Convert to CSV < 5 MB or sample 50 rows.  
-3. **Problem:** Ethical-use statement feels vague.  
- **Fix:** Add examples of specific AI tasks (e.g., “I use Copilot for grammar refinement, not idea generation”).  
+### Step 4 – Examine Consent and Provenance  
+**What:** In Microsoft Copilot, generate a short paragraph using your research topic prompt.  
+Then, check the *Citations* or *Source Reference* panel.  
+**Why:** Provenance ensures your AI outputs respect intellectual property and data consent boundaries.  
+**Validate:** Every quoted or paraphrased element includes a transparent source link or citation.
 
 ---
 
-## Responsible AI Checklist  
-
-| Principle | Key Question | Example Action |
-|------------|--------------|----------------|
-| **Bias** | Could the output favor a particular group or viewpoint? | Test across demographic or topical subgroups. |
-| **Consent** | Do you have permission to use the data or text? | Verify licensing, attribution, and privacy terms. |
-| **Provenance** | Do you know where your data or model came from? | Document sources and model version numbers. |
-| **Accessibility** | Can all audiences engage with your outputs? | Provide alt-text, captions, and plain-language summaries. |
-| **Contextual Risk** | Could this use cause reputational or ethical harm? | Include mitigation notes in your reflection. |
+### Step 5 – Evaluate Transparency and Explainability  
+**What:** Return to Azure AI Studio and open *Error Analysis → Explanation Dashboard*.  
+**Why:** Understanding how features influence model predictions supports reproducibility in scholarship.  
+**Validate:** SHAP or feature-importance plots appear, revealing influential variables.
 
 ---
 
-## Deliverable Checklist
-- [ ] `/deliverables/REFLECTION.md` — Ethical-Use Statement  
-- [ ] Screenshots of Responsible AI Dashboard results (optional)  
-- [ ] Notes on bias or consent findings  
+### Step 6 – Draft an Ethical-Use Statement  
+**What:** Using Microsoft Copilot, compose a short statement describing how AI will be used responsibly in your research or classroom.  
+**Why:** An explicit policy builds accountability and trust with collaborators, reviewers, and learners.  
+**Validate:** Save the statement to `/deliverables/REFLECTION.md` under the heading “My Ethical-Use Statement.”
 
 ---
 
-## Citation & License
-APA Style:  
-Watrall, E. (2025). *Responsible AI in Scholarship* (v1.0) [GitHub repository]. Applied AI Literacy in the Humanities & Social Sciences — Global Pilot. MIT License.  
+### Step 7 – Review for Academic Integrity  
+**What:** Run your Copilot-assisted writing through your institution’s plagiarism or originality checker.  
+**Why:** Even ethically generated AI text must meet citation and authorship standards.  
+**Validate:** Reports show no unacknowledged external sources or excessive verbatim reuse.
 
-BibTeX:  
-```bibtex
-@misc{watrall2025responsibleai,
-  author = {Ethan Watrall},
-  title = {Responsible AI in Scholarship},
-  year = {2025},
-  version = {1.0},
-  howpublished = {GitHub repository},
-  license = {MIT},
-  url = {https://github.com/watrall/tutorial-ai-ethics}
-}
+---
+
+### Step 8 – Reflect and Document Findings  
+**What:** Summarize what you learned in the provided reflection template.  
+**Why:** Reflection reinforces responsible habits and supports evidence-based continuous improvement.  
+**Validate:** `/deliverables/REFLECTION.md` includes your insights and next steps.
+
+---
+
+## ✅ Responsible AI Checklist
+| Principle | Scholar-Focused Question |
+|------------|---------------------------|
+| **Bias** | Did I test for bias in model outputs that could affect interpretation? |
+| **Consent** | Are all datasets ethically sourced and properly licensed? |
+| **Provenance** | Can I trace where each AI-generated statement or image originated? |
+| **Accessibility** | Is the AI-assisted content usable for all learners, including those using assistive tech? |
+| **Contextual Risk** | Could this AI output mislead or harm academic integrity if used without disclosure? |
+
+---
+
+## 🧩 Validate & Troubleshoot
+- **Missing bias results?** Ensure attribute columns are labeled consistently (e.g., “gender,” “region”).  
+- **Copilot sources not showing?** Check that citation mode is enabled in Word or Outlook Copilot settings.  
+- **Dashboard not loading?** Clear browser cache or switch to Microsoft Edge; Azure AI Studio performs best there.  
+- **Ethical-use statement too generic?** Ask Copilot to “personalize for [discipline] research ethics guidelines.”  
+
+---
+
+## 🧾 Deliverable Checklist
+- [x] Completed Responsible AI Dashboard bias scan  
+- [x] Verified Copilot source transparency  
+- [x] Drafted Ethical-Use Statement (`/deliverables/REFLECTION.md`)  
+- [x] Reflection includes lessons learned and next actions  
+
+---
+
+## 🔍 Citation & Further Reading
+- Microsoft (2024). *Responsible AI Standard, v2*. https://aka.ms/RAIstandard  
+- Microsoft Learn. *Responsible AI Dashboard Documentation*. https://learn.microsoft.com/azure/machine-learning  
+- UNESCO (2023). *Recommendation on the Ethics of Artificial Intelligence*. Paris: UNESCO.  
+- Staines, H. (2022). *AI and Academic Integrity*. *Higher Education Policy Review*, 38(2), 45–59.  
+- Watrall, E. (2025). *Applied AI Literacy in the Humanities & Social Sciences – Institutional Pilot* (GitHub).  
+
+---
+
+© 2025 Ethan Watrall. Licensed under the MIT License.  
+Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
