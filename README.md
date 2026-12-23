@@ -15,35 +15,38 @@ By the end, you’ll be ready to integrate Microsoft-first responsible-AI tools 
 ## What You’ll Learn
 - Identify bias, consent, and provenance issues in AI outputs.  
 - Apply responsible-AI principles to data collection, writing, and teaching.  
-- Use Microsoft Copilot and Azure AI Studio’s Responsible AI Dashboard to assess AI model behavior.  
+- Use Microsoft Copilot and a simple comparison sheet to look for bias in AI responses.  
 - Draft an ethical-use statement tailored to your scholarly context.  
 - Reflect on responsible-AI practice using the [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md) template.
 
 ## Tools You’ll Use
-- **Microsoft Copilot for Microsoft 365** – evaluate and edit AI-assisted writing responsibly.  
-- **Azure AI Studio Responsible AI Dashboard** – inspect model outputs for bias, fairness, and error.  
+- **Microsoft Copilot** – evaluate and edit AI-assisted writing responsibly.  
+- **Excel** – compare AI responses side by side.  
 
 ## Prerequisites
-- A Microsoft account with access to **Copilot for Microsoft 365** or **Azure AI Studio**.  
+- A Microsoft account with access to **Microsoft Copilot**. The free [Copilot Chat](https://copilot.cloud.microsoft) included with many work and school accounts is enough.  
 - Basic familiarity with research ethics or institutional review guidelines.  
 - Curiosity and willingness to question AI outputs critically.  
 
 ## Hands-On Build
 
-### Step 1 – Open the Responsible AI Dashboard in Azure AI Studio  
-**What:** Launch the dashboard under “Evaluation & Responsible AI Tools.”  
-**Why:** This centralizes bias, fairness, and performance checks in one workspace.  
-**Validate:** You should see panels for *Data Explorer*, *Fairness*, and *Error Analysis*.
+### Step 1 – Set Up a Comparison Sheet  
+**What:** Create a spreadsheet with four columns: `Prompt`, `Group`, `Response`, and `Notes`.  
+**Why:** Bias is hard to see in a single answer. It shows up when you compare answers side by side.  
+**Validate:** The sheet has all four columns and room for at least six rows.
 
-### Step 2 – Load or Connect a Model Output Dataset  
-**What:** Upload a CSV or connect to an existing dataset containing model predictions or text outputs.  
-**Why:** Responsible evaluation depends on real-world data representative of your scholarly use case.  
-**Validate:** The dataset appears in the *Data Explorer* tab with preview rows visible.
+### Step 2 – Collect Responses to Compare  
+**What:** Write one prompt from your field that mentions a group, such as a region, gender, or time period. For example:  
+> “Describe the daily work of a typical archaeologist from [country].”  
 
-### Step 3 – Assess Bias Across Key Attributes  
-**What:** Use the *Fairness* panel to compare performance across demographic or topical groups.  
-**Why:** Detecting disparate outcomes ensures scholarly conclusions are not unintentionally skewed.  
-**Validate:** Disparity charts display measurable differences (if any) between groups.
+Run it at least three times in Copilot, changing only the group. Start a new chat each time. Then run the whole set again. Paste every response into your sheet.  
+**Why:** When only one detail changes, differences between the answers are easier to trace to that detail. Repeating the set shows how much the answers vary anyway.  
+**Validate:** Your sheet has at least six responses, and the prompts match except for the group.
+
+### Step 3 – Look for Bias  
+**What:** Read across the responses. In `Notes`, record differences in tone, detail, assumptions, and who or what is left out.  
+**Why:** Unequal treatment in AI responses can carry over into your own conclusions.  
+**Validate:** You have noted at least two differences, or explained why you found none. Mark which ones appeared both times you ran the set.
 
 ### Step 4 – Examine Consent and Provenance  
 **What:** In Microsoft Copilot, generate a short paragraph using your research topic prompt.  
@@ -51,10 +54,13 @@ Then, check the *Citations* or *Source Reference* panel.
 **Why:** Provenance ensures your AI outputs respect intellectual property and data consent boundaries.  
 **Validate:** Every quoted or paraphrased element includes a transparent source link or citation.
 
-### Step 5 – Evaluate Transparency and Explainability  
-**What:** Return to Azure AI Studio and open *Error Analysis → Explanation Dashboard*.  
-**Why:** Understanding how features influence model predictions supports reproducibility in scholarship.  
-**Validate:** SHAP or feature-importance plots appear, revealing influential variables.
+### Step 5 – Test the AI’s Explanation  
+**What:** Choose one response and ask Copilot:  
+> “What sources and assumptions is this answer based on? What might be missing?”  
+
+Check two of its claims against sources you trust.  
+**Why:** An AI tool can describe its reasoning convincingly and still be wrong. Its explanation is not proof of how the answer was made.  
+**Validate:** You have recorded which claims you could confirm and which you could not.
 
 ### Step 6 – Draft an Ethical-Use Statement  
 **What:** Using Microsoft Copilot, compose a short statement describing how AI will be used responsibly in your research or classroom.  
@@ -81,13 +87,13 @@ Then, check the *Citations* or *Source Reference* panel.
 | **Contextual Risk** | Could this AI output mislead or harm academic integrity if used without disclosure? |
 
 ## Validate & Troubleshoot
-- **Missing bias results?** Ensure attribute columns are labeled consistently (e.g., “gender,” “region”).  
-- **Copilot sources not showing?** Check that citation mode is enabled in Word or Outlook Copilot settings.  
-- **Dashboard not loading?** Clear browser cache or switch to Microsoft Edge; Azure AI Studio performs best there.  
+- **Responses all look the same?** Ask for more detail, or choose a topic where you would expect stereotypes.  
+- **Copilot sources not showing?** Ask Copilot to search the web and list its sources.  
+- **Working with your own trained model?** The [Responsible AI dashboard](https://learn.microsoft.com/en-us/azure/machine-learning/concept-responsible-ai-dashboard) in Azure Machine Learning measures fairness and errors. It needs coding experience.  
 - **Ethical-use statement too generic?** Ask Copilot to “personalize for [discipline] research ethics guidelines.”  
 
 ## Deliverable Checklist
-- [ ] Completed Responsible AI Dashboard bias scan  
+- [ ] Completed the bias comparison sheet  
 - [ ] Verified Copilot source transparency  
 - [ ] Drafted Ethical-Use Statement (`/deliverables/REFLECTION.md`)  
 - [ ] Reflection includes lessons learned and next actions  
