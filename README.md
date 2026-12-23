@@ -15,7 +15,7 @@ By the end, you’ll be ready to integrate Microsoft-first responsible-AI tools 
 - Apply responsible-AI principles to data collection, writing, and teaching.  
 - Use Microsoft Copilot and Azure AI Studio’s Responsible AI Dashboard to assess AI model behavior.  
 - Draft an ethical-use statement tailored to your scholarly context.  
-- Reflect on responsible-AI practice using the `/deliverables/REFLECTION.md` template.
+- Reflect on responsible-AI practice using the [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md) template.
 
 ## Tools You’ll Use
 - **Microsoft Copilot for Microsoft 365** – evaluate and edit AI-assisted writing responsibly.  
@@ -85,10 +85,10 @@ Then, check the *Citations* or *Source Reference* panel.
 - **Ethical-use statement too generic?** Ask Copilot to “personalize for [discipline] research ethics guidelines.”  
 
 ## Deliverable Checklist
-- [x] Completed Responsible AI Dashboard bias scan  
-- [x] Verified Copilot source transparency  
-- [x] Drafted Ethical-Use Statement (`/deliverables/REFLECTION.md`)  
-- [x] Reflection includes lessons learned and next actions  
+- [ ] Completed Responsible AI Dashboard bias scan  
+- [ ] Verified Copilot source transparency  
+- [ ] Drafted Ethical-Use Statement (`/deliverables/REFLECTION.md`)  
+- [ ] Reflection includes lessons learned and next actions  
 
 © 2025 Ethan Watrall. Licensed under the MIT License.  
 Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
