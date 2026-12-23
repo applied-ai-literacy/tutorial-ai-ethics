@@ -1,0 +1,19 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: Responsible AI in Scholarship
+description: See how bias, consent, provenance and transparency affect academic integrity. You compare AI
+  responses for bias and write an ethical-use statement for your own work.
+topics:
+  - ai-practice
+tools:
+  - Microsoft Copilot
+  - Excel
+difficulty: Beginner
+duration: About 1 hour
+needs: A Microsoft account with access to Copilot, including the free Copilot Chat, and a spreadsheet program.
+license:
+  name: MIT
+  path: LICENSE
+attachments:
+  - path: deliverables/REFLECTION.md
+    page: README.md
+    label: Reflection template
