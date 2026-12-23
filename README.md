@@ -5,6 +5,8 @@
 
 *Accessibility verified: screen-reader friendly, plain-language compliant*
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Artificial intelligence is reshaping how scholarship is conducted—from literature reviews and data analysis to writing and peer review. Yet with that power comes ethical responsibility.  
 This tutorial introduces the foundations of **Responsible AI in Scholarship**, helping educators, researchers, and students understand how bias, consent, provenance, and transparency intersect with academic integrity.  
 You’ll explore how to critically evaluate AI-generated content, safeguard consent in training data, and write an ethical-use statement that ensures AI enhances—rather than undermines—academic trust.  
@@ -90,5 +92,4 @@ Then, check the *Citations* or *Source Reference* panel.
 - [ ] Drafted Ethical-Use Statement (`/deliverables/REFLECTION.md`)  
 - [ ] Reflection includes lessons learned and next actions  
 
-© 2025 Ethan Watrall. Licensed under the MIT License.  
-Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
+© 2025 Ethan Watrall. Licensed under the MIT License.
